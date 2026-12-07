@@ -3,9 +3,7 @@
   {
    "id": "trt_trt1",
    "type": "tv",
-   "name": "TRT 1",
-   "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png",
-   "posterShape": "square"
+   "name": "TRT 1"
   }
  ]
 }
