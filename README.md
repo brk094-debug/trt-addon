@@ -1,4 +1,4 @@
-# TRT 1 (Resmi) – Stremio & Nuvio Addon
+# TRT 1 Canlı – Stremio & Nuvio Addon
 
 TRT 1 canlı yayınını **Stremio** ve **Nuvio**'da yüksek kalitede izlemek için küçük, açık kaynaklı bir addon.
 Yayınlar doğrudan **TRT'nin kendi resmi sunucusundan** (`medya.trt.com.tr`) gelir. Bu addon hiçbir video barındırmaz, sadece resmi yayın adresini uygulamaya gösterir.
@@ -38,7 +38,7 @@ Kaliteler sabittir. Bazı oynatıcılar "otomatik kalite" adresinde en düşük 
 
 ## Bilinmesi gerekenler
 
-- Bu addon **resmi değildir**, TRT ile bir bağlantısı yoktur. TRT 1 adı, logosu ve yayın içeriği TRT'ye aittir.
+- Bu addon **resmi değildir**, TRT ile bir bağlantısı yoktur. TRT 1 adı ve yayın içeriği TRT'ye aittir.
 - Yayın hakları nedeniyle bazı programlar (özellikle spor karşılaşmaları) **yurt dışından açılmayabilir**. Bu, TRT'nin kendi kısıtlamasıdır.
 - TRT yayın adresini değiştirirse addon çalışmayı durdurabilir. Böyle bir durumda [issue](https://github.com/brk094-debug/trt-addon/issues) açabilirsin.
 

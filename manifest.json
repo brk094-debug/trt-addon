@@ -1,9 +1,8 @@
 {
  "id": "local.trt1.official",
- "version": "1.0.0",
- "name": "TRT 1 (Resmi)",
- "description": "TRT 1 canli yayini, TRT'nin resmi sunucusundan 1440p ve 1080p.",
- "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png",
+ "version": "1.0.1",
+ "name": "TRT 1 Canlı",
+ "description": "TRT 1 canli yayini, TRT'nin kendi sunucusundan 1440p ve 1080p. TRT ile bagli degildir.",
  "resources": [
   "catalog",
   "meta",
