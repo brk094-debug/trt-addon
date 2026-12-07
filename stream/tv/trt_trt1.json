@@ -1,0 +1,17 @@
+{
+ "streams": [
+  {
+   "name": "TRT 1",
+   "title": "1440p · 50 fps",
+   "url": "https://tv-trt1.medya.trt.com.tr/master_1440.m3u8",
+   "behaviorHints": {
+    "notWebReady": false
+   }
+  },
+  {
+   "name": "TRT 1",
+   "title": "1080p · 50 fps",
+   "url": "https://tv-trt1.medya.trt.com.tr/master_1080.m3u8"
+  }
+ ]
+}
